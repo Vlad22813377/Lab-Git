@@ -50,7 +50,7 @@ int main() {
 
     if (correctInputData(a, b, h, n)) {
         string write_in;
-        cout << "Записати результати у файл? yes (+) / no (any symbol)" << endl;
+        cout << "Записати результати у файл? Файл збережться до папки застосунку. yes (+) / no (any symbol)" << endl;
         cin >> write_in;
         bool choice = false;
         ofstream fout;
